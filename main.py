@@ -27,6 +27,8 @@ def main():
     # Step 4: Export reports
     json_export(inventory)
     csv_convert(inventory)
+    # Comment to push
+    print("Raj Sharma")
 
     logging.info("EC2 Inventory process completed successfully")
 
